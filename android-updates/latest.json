@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.6.6",
+  "versionCode": 18,
+  "versionName": "1.6.7",
   "size": 238316,
-  "file": "Blank-i-Tacho-1.6.6.apk",
-  "sha256": "bb6b909be7147bfd9cc6bdc7127451011fa5041f1b4c77fee807a16fdcd4c11a",
-  "notes": "Проверка обновлений запрашивает свежий номер версии и не использует локальную копию ответа."
+  "file": "Blank-i-Tacho-1.6.7.apk",
+  "sha256": "7fc2689dd6eead518cce832db7926bb931e65564ef06ee12defa37a2d2554a73",
+  "notes": "Тест установки поверх 1.6.6. Только новый номер версии, без изменений в приложении."
 }
